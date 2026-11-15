@@ -52,6 +52,7 @@
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
       <span></span><span></span>
     </button>
+    <span class="nav-progresso" aria-hidden="true"></span>
   </nav>
   <div class="menu-movel" id="menu-movel" hidden>
     <a href="#como-funciona">Como funciona</a>
@@ -63,65 +64,116 @@
 
 <main id="conteudo">
   <section class="hero" id="topo">
-    <p class="selo">Para médicos plantonistas</p>
-    <h1 class="titulo-hero">Seus plantões e quem ainda não pagou,<br> num lugar só.</h1>
-    <p class="sub-hero">O TurnMed organiza a sua escala, avisa antes de cada plantão e mostra cada pagamento atrasado, hospital por hospital.</p>
-    <div class="hero-acoes">
-      <a class="botao" data-cta href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+    <p class="selo entra" style="--d: 100ms"><span class="selo-ponto" aria-hidden="true"></span>Para médicos plantonistas</p>
+    <h1 class="titulo-hero entra" style="--d: 200ms">Seus plantões e quem ainda não pagou,<br> num lugar só.</h1>
+    <p class="sub-hero entra" style="--d: 320ms">O TurnMed organiza a sua escala, avisa antes de cada plantão e mostra cada pagamento atrasado, hospital por hospital.</p>
+    <div class="hero-acoes entra" style="--d: 440ms">
+      <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
       <p class="hero-nota">Beta no Android agora. iPhone em seguida.</p>
     </div>
-    <ul class="provas" aria-label="Garantias">
+    <ul class="provas entra" style="--d: 560ms" aria-label="Garantias">
       <li><i class="ph ph-wifi-slash" aria-hidden="true"></i>Funciona sem internet</li>
       <li><i class="ph ph-hand" aria-hidden="true"></i>Nada é enviado sem você ver</li>
       <li><i class="ph ph-trash" aria-hidden="true"></i>Exclua a conta pelo app</li>
     </ul>
-    <div class="vitrine" aria-label="Telas do aplicativo">
-      <img class="tela tela-lado" src="img/agenda.webp" width="780" height="1688" alt="Agenda de novembro com os plantões marcados por cor de hospital">
+    <div class="vitrine entra" style="--d: 640ms" aria-label="Telas do aplicativo">
+      <div class="brilho" aria-hidden="true"></div>
+      <img class="tela tela-esq" src="img/novo-plantao.webp" width="780" height="1688" alt="Cadastro de plantão: Hospital São Lucas, quinta 12, às 19:00, 12 horas, R$ 1.800 com pagamento em 30 dias">
       <img class="tela tela-centro" src="img/inicio.webp" width="780" height="1688" alt="Tela inicial com o próximo plantão no Hospital São Lucas, das 19:00 às 07:00, valor de R$ 1.800">
-      <img class="tela tela-lado" src="img/financeiro.webp" width="780" height="1688" alt="Financeiro de novembro: R$ 19.400 previstos, R$ 1.800 atrasados">
+      <img class="tela tela-dir" src="img/hospitais.webp" width="780" height="1688" alt="Lista de hospitais com cor, valor por hora e prazo de pagamento de cada um">
     </div>
   </section>
 
-  <section class="problema revelar" aria-labelledby="problema-titulo">
-    <h2 id="problema-titulo" class="h2">A escala está no grupo, o valor numa planilha e o pagamento na memória.</h2>
-    <p class="texto">Quem dá plantão em três ou quatro hospitais sabe como termina: um mês que não fecha, um repasse que ninguém lembrou de cobrar e a sensação de trabalhar sem saber quanto vai entrar. O TurnMed junta tudo isso num só lugar, com o prazo de pagamento de cada hospital.</p>
+  <div class="faixa" aria-label="Especialidades">
+    <p class="faixa-rotulo">Feito para quem dá plantão em</p>
+    <div class="faixa-trilho">
+      <ul class="faixa-lista">
+        <li>UTI</li><li>Emergência</li><li>Pediatria</li><li>Clínica médica</li><li>Anestesia</li><li>Obstetrícia</li><li>UPA</li><li>Ortopedia</li><li>Cardiologia</li><li>Neonatologia</li>
+      </ul>
+      <ul class="faixa-lista" aria-hidden="true">
+        <li>UTI</li><li>Emergência</li><li>Pediatria</li><li>Clínica médica</li><li>Anestesia</li><li>Obstetrícia</li><li>UPA</li><li>Ortopedia</li><li>Cardiologia</li><li>Neonatologia</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="problema" aria-labelledby="problema-titulo">
+    <h2 id="problema-titulo" class="h2 revelar">A escala está no grupo, o valor numa planilha e o pagamento na memória.</h2>
+    <div class="pedacos" aria-hidden="true">
+      <div class="pedaco pedaco-msg" style="--x0: -120px; --y0: 40px; --r0: -9deg">
+        <span class="pedaco-rotulo">Grupo da escala · 22:47</span>
+        <p>Escala de dezembro: dias 5, 12 e 19, noturno. Confirmem até sexta.</p>
+      </div>
+      <div class="pedaco pedaco-planilha" style="--x0: 30px; --y0: -50px; --r0: 6deg">
+        <span class="pedaco-rotulo">plantoes_2026.xlsx</span>
+        <table>
+          <tr><td>Santa Casa</td><td>14/10</td><td>1.800</td><td class="duvida">?</td></tr>
+          <tr><td>São Lucas</td><td>21/10</td><td>1.800</td><td>ok</td></tr>
+          <tr><td>UPA</td><td>27/10</td><td>1.600</td><td class="duvida">?</td></tr>
+        </table>
+      </div>
+      <div class="pedaco pedaco-nota" style="--x0: 130px; --y0: 30px; --r0: -5deg">
+        <span class="pedaco-rotulo">Lembrete no papel</span>
+        <p><span class="caixa"></span>Cobrar a UPA de outubro</p>
+      </div>
+    </div>
+    <p class="texto problema-texto revelar">Quem dá plantão em três ou quatro hospitais sabe como termina: um mês que não fecha, um repasse que ninguém lembrou de cobrar e a sensação de trabalhar sem saber quanto vai entrar. O TurnMed junta tudo isso num só lugar, com o prazo de pagamento de cada hospital.</p>
   </section>
 
-  <section class="beneficios" aria-label="O que o TurnMed faz">
-    <article class="beneficio revelar">
-      <div class="beneficio-texto">
-        <p class="rotulo">Agenda</p>
-        <h3 class="h3">Veja o mês inteiro de relance.</h3>
-        <p class="texto">Cada hospital tem a sua cor no calendário. Lance um plantão em segundos ou vários de uma vez (semanal, quinzenal, 12x36), ou cole a escala do jeito que chegou no grupo.</p>
+  <section class="historia" aria-label="O que o TurnMed faz">
+    <div class="historia-passos">
+      <article class="beneficio" data-tela="0">
+        <div class="beneficio-texto">
+          <p class="rotulo">Agenda</p>
+          <h3 class="h3">Veja o mês inteiro de relance.</h3>
+          <p class="texto">Cada hospital tem a sua cor no calendário. Lance um plantão em segundos ou vários de uma vez (semanal, quinzenal, 12x36), ou cole a escala do jeito que chegou no grupo.</p>
+        </div>
+        <img class="tela tela-movel" src="img/agenda.webp" width="780" height="1688" loading="lazy" alt="Calendário do mês com pontos coloridos por hospital e a lista de plantões do dia">
+      </article>
+      <article class="beneficio" data-tela="1">
+        <div class="beneficio-texto">
+          <p class="rotulo">Pagamentos</p>
+          <h3 class="h3">Saiba quem ainda não pagou.</h3>
+          <p class="texto">Você define o prazo de cada hospital e o app acompanha. O que está atrasado aparece em destaque, com uma mensagem de cobrança pronta para você revisar e enviar.</p>
+        </div>
+        <img class="tela tela-movel" src="img/financeiro.webp" width="780" height="1688" loading="lazy" alt="Resumo do mês com recebido, a receber e atrasado, e um plantão da Santa Casa atrasado há 14 dias">
+      </article>
+      <article class="beneficio" data-tela="2">
+        <div class="beneficio-texto">
+          <p class="rotulo">Lembretes</p>
+          <h3 class="h3">Nenhum plantão esquecido.</h3>
+          <p class="texto">Receba um aviso antes de cada plantão, com a antecedência que você escolher. Se preferir, os plantões também aparecem no calendário do seu celular.</p>
+        </div>
+        <img class="tela tela-movel" src="img/detalhe.webp" width="780" height="1688" loading="lazy" alt="Detalhe do plantão: hoje, em 3 horas e 20 minutos, das 19:00 às 07:00, pagamento previsto em 12 de dezembro">
+      </article>
+    </div>
+    <div class="historia-palco" aria-hidden="true">
+      <div class="palco-brilho"></div>
+      <div class="palco-telefone">
+        <img class="ativa" src="img/agenda.webp" width="780" height="1688" alt="">
+        <img src="img/financeiro.webp" width="780" height="1688" alt="" loading="lazy">
+        <img src="img/detalhe.webp" width="780" height="1688" alt="" loading="lazy">
       </div>
-      <img class="tela" src="img/agenda.webp" width="780" height="1688" loading="lazy" alt="Calendário do mês com pontos coloridos por hospital e a lista de plantões do dia">
-    </article>
+      <div class="palco-pontos"><span class="ativa"></span><span></span><span></span></div>
+    </div>
+  </section>
 
-    <article class="beneficio revelar">
-      <div class="beneficio-texto">
-        <p class="rotulo">Pagamentos</p>
-        <h3 class="h3">Saiba quem ainda não pagou.</h3>
-        <p class="texto">Você define o prazo de cada hospital e o app acompanha. O que está atrasado aparece em destaque, com uma mensagem de cobrança pronta para você revisar e enviar.</p>
-      </div>
-      <img class="tela" src="img/financeiro.webp" width="780" height="1688" loading="lazy" alt="Resumo do mês com recebido, a receber e atrasado, e um plantão da Santa Casa atrasado há 14 dias">
-    </article>
-
-    <article class="beneficio revelar">
-      <div class="beneficio-texto">
-        <p class="rotulo">Lembretes</p>
-        <h3 class="h3">Nenhum plantão esquecido.</h3>
-        <p class="texto">Receba um aviso antes de cada plantão, com a antecedência que você escolher. Se preferir, os plantões também aparecem no calendário do seu celular.</p>
-      </div>
-      <img class="tela" src="img/detalhe.webp" width="780" height="1688" loading="lazy" alt="Detalhe do plantão: hoje, em 3 horas e 20 minutos, das 19:00 às 07:00, pagamento previsto em 12 de dezembro">
-    </article>
-
-    <article class="beneficio beneficio-sem-tela revelar">
-      <div class="beneficio-texto">
+  <section class="contador revelar" aria-labelledby="contador-titulo">
+    <div class="contador-cartao">
+      <div class="contador-texto">
         <p class="rotulo">Contabilidade</p>
-        <h3 class="h3">O mês pronto para o contador.</h3>
+        <h3 id="contador-titulo" class="h3">O mês pronto para o contador.</h3>
         <p class="texto">Gere um resumo mensal com todos os plantões, valores e recebimentos, pronto para compartilhar. Ainda não tem contador? O app conecta você à AF Contabilidade, parceira do TurnMed.</p>
       </div>
-    </article>
+      <div class="resumo" aria-hidden="true">
+        <div class="resumo-topo"><span>Resumo de novembro</span><i class="ph ph-file-text"></i></div>
+        <div class="resumo-linha" style="--i: 0"><span>Plantões</span><strong>9 · 132h</strong></div>
+        <div class="resumo-linha" style="--i: 1"><span>Recebido</span><strong>R$ 6.300</strong></div>
+        <div class="resumo-linha" style="--i: 2"><span>A receber</span><strong>R$ 11.300</strong></div>
+        <div class="resumo-linha resumo-atraso" style="--i: 3"><span>Atrasado</span><strong>R$ 1.800</strong></div>
+        <div class="resumo-total" style="--i: 4"><span>Total previsto</span><strong>R$ 19.400</strong></div>
+        <div class="resumo-enviar" style="--i: 5"><i class="ph ph-share-network"></i>Compartilhar com o contador</div>
+      </div>
+    </div>
   </section>
 
   <section class="tagline" aria-label="Resumo">
@@ -131,17 +183,17 @@
   <section class="como revelar" id="como-funciona" aria-labelledby="como-titulo">
     <h2 id="como-titulo" class="h2">Começa em três passos</h2>
     <ol class="passos">
-      <li>
+      <li style="--i: 0">
         <span class="passo-num">1</span>
         <h3 class="h4">Cadastre os hospitais</h3>
         <p class="texto">Nome, cor, valor padrão do plantão e em quantos dias cada um costuma pagar.</p>
       </li>
-      <li>
+      <li style="--i: 1">
         <span class="passo-num">2</span>
         <h3 class="h4">Lance os plantões</h3>
         <p class="texto">Um por um, em lote ou colando a escala. O valor e o prazo vêm do hospital.</p>
       </li>
-      <li>
+      <li style="--i: 2">
         <span class="passo-num">3</span>
         <h3 class="h4">Marque quando receber</h3>
         <p class="texto">O resto o TurnMed acompanha: o que entrou, o que falta e o que passou do prazo.</p>
@@ -153,22 +205,22 @@
     <h2 id="seguranca-titulo" class="h2">Seus dados continuam seus</h2>
     <div class="cartoes">
       <div class="cartao">
-        <i class="ph ph-wifi-slash" aria-hidden="true"></i>
+        <span class="cartao-icone"><i class="ph ph-wifi-slash" aria-hidden="true"></i></span>
         <h3 class="h4">Funciona sem internet</h3>
         <p class="texto">No plantão sem sinal, você salva normalmente. Tudo sobe quando a conexão voltar.</p>
       </div>
       <div class="cartao">
-        <i class="ph ph-hand" aria-hidden="true"></i>
+        <span class="cartao-icone"><i class="ph ph-hand" aria-hidden="true"></i></span>
         <h3 class="h4">Nada sai sem você ver</h3>
         <p class="texto">O app prepara mensagens, mas quem revisa e envia é você. Sempre.</p>
       </div>
       <div class="cartao">
-        <i class="ph ph-cloud-arrow-up" aria-hidden="true"></i>
+        <span class="cartao-icone"><i class="ph ph-cloud-arrow-up" aria-hidden="true"></i></span>
         <h3 class="h4">Backup quando quiser</h3>
         <p class="texto">Faça uma cópia dos seus dados e restaure se trocar de celular.</p>
       </div>
       <div class="cartao">
-        <i class="ph ph-trash" aria-hidden="true"></i>
+        <span class="cartao-icone"><i class="ph ph-trash" aria-hidden="true"></i></span>
         <h3 class="h4">Exclusão de verdade</h3>
         <p class="texto">Excluiu a conta, apagou tudo: plantões, hospitais, metas e backups.</p>
       </div>
@@ -176,7 +228,10 @@
   </section>
 
   <section class="perguntas revelar" id="perguntas" aria-labelledby="perguntas-titulo">
-    <h2 id="perguntas-titulo" class="h2">Perguntas frequentes</h2>
+    <div class="perguntas-lado">
+      <h2 id="perguntas-titulo" class="h2">Perguntas frequentes</h2>
+      <p class="texto">Não achou o que procurava? Escreva para <a href="mailto:gestaoturnmed@gmail.com">gestaoturnmed@gmail.com</a>.</p>
+    </div>
     <div class="faq">
       <details>
         <summary>Quando o TurnMed chega nas lojas?</summary>
@@ -206,9 +261,13 @@
   </section>
 
   <section class="final revelar" aria-labelledby="final-titulo">
-    <h2 id="final-titulo" class="h2">Teste antes de todo mundo</h2>
-    <p class="texto">Mande um e-mail dizendo se o seu celular é Android ou iPhone. A gente responde com o convite para o beta.</p>
-    <a class="botao" data-cta href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+    <div class="final-cartao">
+      <div class="final-brilho" aria-hidden="true"></div>
+      <img class="final-icone" src="img/icone.png" width="96" height="96" alt="">
+      <h2 id="final-titulo" class="h2">Teste antes de todo mundo</h2>
+      <p class="texto">Mande um e-mail dizendo se o seu celular é Android ou iPhone. A gente responde com o convite para o beta.</p>
+      <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+    </div>
   </section>
 </main>
 
