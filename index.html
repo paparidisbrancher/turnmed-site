@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TurnMed · plantões e pagamentos do médico plantonista</title>
+<meta name="description" content="O TurnMed organiza os plantões do médico plantonista, avisa antes de cada um e mostra quem ainda não pagou, hospital por hospital.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="TurnMed · plantões e pagamentos em dia">
+<meta property="og:description" content="Seus plantões e quem ainda não pagou, num lugar só. App para médicos plantonistas.">
+<meta property="og:image" content="https://paparidisbrancher.github.io/turnmed-site/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Quando o TurnMed chega nas lojas?", "acceptedAnswer": {"@type": "Answer", "text": "Primeiro no Android, pelo Google Play. A versão para iPhone vem depois. Quem pedir para testar agora entra no beta antes do lançamento."}},
+    {"@type": "Question", "name": "O app manda cobrança para o hospital sozinho?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O TurnMed monta a mensagem e abre o compartilhamento do seu celular. Você revisa, escolhe o aplicativo e envia. Nada sai do app sem você ver."}},
+    {"@type": "Question", "name": "Funciona sem internet?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O que você salva fica no aparelho e vai para o servidor assim que a conexão voltar, sem perder nada pelo caminho."}},
+    {"@type": "Question", "name": "Consigo importar a escala que já tenho?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cole o texto da escala, do jeito que chegou no grupo, ou importe uma planilha CSV. Também dá para lançar vários plantões de uma vez, como semanal, quinzenal ou 12x36."}},
+    {"@type": "Question", "name": "O TurnMed calcula meus impostos?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ele gera um resumo mensal dos seus plantões para você enviar ao seu contador. Se ainda não tem um, o app conecta você à AF Contabilidade, parceira do TurnMed."}},
+    {"@type": "Question", "name": "Como excluo minha conta e meus dados?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo próprio app: Perfil, Excluir minha conta. Conta, plantões, hospitais, metas e backups são apagados de forma definitiva."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Principal">
+    <a class="marca" href="#topo" aria-label="TurnMed, início da página">
+      <img src="img/icone.png" alt="" width="28" height="28">
+      <span>TurnMed</span>
+    </a>
+    <div class="nav-links">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#seguranca">Seus dados</a>
+      <a href="#perguntas">Perguntas</a>
+    </div>
+    <a class="botao botao-pequeno" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar</a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+  <div class="menu-movel" id="menu-movel" hidden>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#seguranca">Seus dados</a>
+    <a href="#perguntas">Perguntas</a>
+    <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="topo">
+    <p class="selo">Para médicos plantonistas</p>
+    <h1 class="titulo-hero">Seus plantões e quem ainda não pagou,<br> num lugar só.</h1>
+    <p class="sub-hero">O TurnMed organiza a sua escala, avisa antes de cada plantão e mostra cada pagamento atrasado, hospital por hospital.</p>
+    <div class="hero-acoes">
+      <a class="botao" data-cta href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+      <p class="hero-nota">Beta no Android agora. iPhone em seguida.</p>
+    </div>
+    <ul class="provas" aria-label="Garantias">
+      <li><i class="ph ph-wifi-slash" aria-hidden="true"></i>Funciona sem internet</li>
+      <li><i class="ph ph-hand" aria-hidden="true"></i>Nada é enviado sem você ver</li>
+      <li><i class="ph ph-trash" aria-hidden="true"></i>Exclua a conta pelo app</li>
+    </ul>
+    <div class="vitrine" aria-label="Telas do aplicativo">
+      <img class="tela tela-lado" src="img/agenda.webp" width="780" height="1688" alt="Agenda de novembro com os plantões marcados por cor de hospital">
+      <img class="tela tela-centro" src="img/inicio.webp" width="780" height="1688" alt="Tela inicial com o próximo plantão no Hospital São Lucas, das 19:00 às 07:00, valor de R$ 1.800">
+      <img class="tela tela-lado" src="img/financeiro.webp" width="780" height="1688" alt="Financeiro de novembro: R$ 19.400 previstos, R$ 1.800 atrasados">
+    </div>
+  </section>
+
+  <section class="problema revelar" aria-labelledby="problema-titulo">
+    <h2 id="problema-titulo" class="h2">A escala está no grupo, o valor numa planilha e o pagamento na memória.</h2>
+    <p class="texto">Quem dá plantão em três ou quatro hospitais sabe como termina: um mês que não fecha, um repasse que ninguém lembrou de cobrar e a sensação de trabalhar sem saber quanto vai entrar. O TurnMed junta tudo isso num só lugar, com o prazo de pagamento de cada hospital.</p>
+  </section>
+
+  <section class="beneficios" aria-label="O que o TurnMed faz">
+    <article class="beneficio revelar">
+      <div class="beneficio-texto">
+        <p class="rotulo">Agenda</p>
+        <h3 class="h3">Veja o mês inteiro de relance.</h3>
+        <p class="texto">Cada hospital tem a sua cor no calendário. Lance um plantão em segundos ou vários de uma vez (semanal, quinzenal, 12x36), ou cole a escala do jeito que chegou no grupo.</p>
+      </div>
+      <img class="tela" src="img/agenda.webp" width="780" height="1688" loading="lazy" alt="Calendário do mês com pontos coloridos por hospital e a lista de plantões do dia">
+    </article>
+
+    <article class="beneficio revelar">
+      <div class="beneficio-texto">
+        <p class="rotulo">Pagamentos</p>
+        <h3 class="h3">Saiba quem ainda não pagou.</h3>
+        <p class="texto">Você define o prazo de cada hospital e o app acompanha. O que está atrasado aparece em destaque, com uma mensagem de cobrança pronta para você revisar e enviar.</p>
+      </div>
+      <img class="tela" src="img/financeiro.webp" width="780" height="1688" loading="lazy" alt="Resumo do mês com recebido, a receber e atrasado, e um plantão da Santa Casa atrasado há 14 dias">
+    </article>
+
+    <article class="beneficio revelar">
+      <div class="beneficio-texto">
+        <p class="rotulo">Lembretes</p>
+        <h3 class="h3">Nenhum plantão esquecido.</h3>
+        <p class="texto">Receba um aviso antes de cada plantão, com a antecedência que você escolher. Se preferir, os plantões também aparecem no calendário do seu celular.</p>
+      </div>
+      <img class="tela" src="img/detalhe.webp" width="780" height="1688" loading="lazy" alt="Detalhe do plantão: hoje, em 3 horas e 20 minutos, das 19:00 às 07:00, pagamento previsto em 12 de dezembro">
+    </article>
+
+    <article class="beneficio beneficio-sem-tela revelar">
+      <div class="beneficio-texto">
+        <p class="rotulo">Contabilidade</p>
+        <h3 class="h3">O mês pronto para o contador.</h3>
+        <p class="texto">Gere um resumo mensal com todos os plantões, valores e recebimentos, pronto para compartilhar. Ainda não tem contador? O app conecta você à AF Contabilidade, parceira do TurnMed.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="tagline" aria-label="Resumo">
+    <p class="tagline-texto" data-palavras><span class="linha">Você cuida dos pacientes.</span> <span class="linha">O TurnMed lembra quem ainda te deve.</span></p>
+  </section>
+
+  <section class="como revelar" id="como-funciona" aria-labelledby="como-titulo">
+    <h2 id="como-titulo" class="h2">Começa em três passos</h2>
+    <ol class="passos">
+      <li>
+        <span class="passo-num">1</span>
+        <h3 class="h4">Cadastre os hospitais</h3>
+        <p class="texto">Nome, cor, valor padrão do plantão e em quantos dias cada um costuma pagar.</p>
+      </li>
+      <li>
+        <span class="passo-num">2</span>
+        <h3 class="h4">Lance os plantões</h3>
+        <p class="texto">Um por um, em lote ou colando a escala. O valor e o prazo vêm do hospital.</p>
+      </li>
+      <li>
+        <span class="passo-num">3</span>
+        <h3 class="h4">Marque quando receber</h3>
+        <p class="texto">O resto o TurnMed acompanha: o que entrou, o que falta e o que passou do prazo.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="seguranca revelar" id="seguranca" aria-labelledby="seguranca-titulo">
+    <h2 id="seguranca-titulo" class="h2">Seus dados continuam seus</h2>
+    <div class="cartoes">
+      <div class="cartao">
+        <i class="ph ph-wifi-slash" aria-hidden="true"></i>
+        <h3 class="h4">Funciona sem internet</h3>
+        <p class="texto">No plantão sem sinal, você salva normalmente. Tudo sobe quando a conexão voltar.</p>
+      </div>
+      <div class="cartao">
+        <i class="ph ph-hand" aria-hidden="true"></i>
+        <h3 class="h4">Nada sai sem você ver</h3>
+        <p class="texto">O app prepara mensagens, mas quem revisa e envia é você. Sempre.</p>
+      </div>
+      <div class="cartao">
+        <i class="ph ph-cloud-arrow-up" aria-hidden="true"></i>
+        <h3 class="h4">Backup quando quiser</h3>
+        <p class="texto">Faça uma cópia dos seus dados e restaure se trocar de celular.</p>
+      </div>
+      <div class="cartao">
+        <i class="ph ph-trash" aria-hidden="true"></i>
+        <h3 class="h4">Exclusão de verdade</h3>
+        <p class="texto">Excluiu a conta, apagou tudo: plantões, hospitais, metas e backups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="perguntas revelar" id="perguntas" aria-labelledby="perguntas-titulo">
+    <h2 id="perguntas-titulo" class="h2">Perguntas frequentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Quando o TurnMed chega nas lojas?</summary>
+        <p>Primeiro no Android, pelo Google Play. A versão para iPhone vem depois. Quem pedir para testar agora entra no beta antes do lançamento.</p>
+      </details>
+      <details>
+        <summary>O app manda cobrança para o hospital sozinho?</summary>
+        <p>Não. O TurnMed monta a mensagem e abre o compartilhamento do seu celular. Você revisa, escolhe o aplicativo e envia. Nada sai do app sem você ver.</p>
+      </details>
+      <details>
+        <summary>Funciona sem internet?</summary>
+        <p>Sim. O que você salva fica no aparelho e vai para o servidor assim que a conexão voltar, sem perder nada pelo caminho.</p>
+      </details>
+      <details>
+        <summary>Consigo importar a escala que já tenho?</summary>
+        <p>Sim. Cole o texto da escala, do jeito que chegou no grupo, ou importe uma planilha CSV. Também dá para lançar vários plantões de uma vez, como semanal, quinzenal ou 12x36.</p>
+      </details>
+      <details>
+        <summary>O TurnMed calcula meus impostos?</summary>
+        <p>Não. Ele gera um resumo mensal dos seus plantões para você enviar ao seu contador. Se ainda não tem um, o app conecta você à AF Contabilidade, parceira do TurnMed.</p>
+      </details>
+      <details>
+        <summary>Como excluo minha conta e meus dados?</summary>
+        <p>Pelo próprio app: Perfil, Excluir minha conta. Conta, plantões, hospitais, metas e backups são apagados de forma definitiva. Se preferir, peça pelo e-mail <a href="mailto:gestaoturnmed@gmail.com">gestaoturnmed@gmail.com</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final revelar" aria-labelledby="final-titulo">
+    <h2 id="final-titulo" class="h2">Teste antes de todo mundo</h2>
+    <p class="texto">Mande um e-mail dizendo se o seu celular é Android ou iPhone. A gente responde com o convite para o beta.</p>
+    <a class="botao" data-cta href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape-marca">
+    <img src="img/icone.png" alt="" width="24" height="24">
+    <span>TurnMed</span>
+  </div>
+  <p class="rodape-aviso">O TurnMed é uma ferramenta de organização pessoal e não substitui orientação contábil, jurídica ou financeira.</p>
+  <nav class="rodape-links" aria-label="Rodapé">
+    <a href="https://turnmed.netlify.app/termos">Termos de uso</a>
+    <a href="https://turnmed.netlify.app/privacidade">Privacidade</a>
+    <a href="https://turnmed.netlify.app">Central de ajuda</a>
+    <a href="mailto:gestaoturnmed@gmail.com">gestaoturnmed@gmail.com</a>
+  </nav>
+</footer>
+
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<script src="site.js" defer></script>
+</body>
+</html>
