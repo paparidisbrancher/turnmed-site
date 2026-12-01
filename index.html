@@ -6,13 +6,15 @@
 <title>TurnMed · plantões e pagamentos do médico plantonista</title>
 <meta name="description" content="O TurnMed organiza os plantões do médico plantonista, avisa antes de cada um e mostra quem ainda não pagou, hospital por hospital.">
 <meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://turnmed.com.br/">
+<meta property="og:url" content="https://turnmed.com.br/">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="TurnMed · plantões e pagamentos em dia">
 <meta property="og:description" content="Seus plantões e quem ainda não pagou, num lugar só. App para médicos plantonistas.">
-<meta property="og:image" content="https://paparidisbrancher.github.io/turnmed-site/img/og.jpg">
+<meta property="og:image" content="https://turnmed.com.br/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +26,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Quando o TurnMed chega nas lojas?", "acceptedAnswer": {"@type": "Answer", "text": "Primeiro no Android, pelo Google Play. A versão para iPhone vem depois. Quem pedir para testar agora entra no beta antes do lançamento."}},
+    {"@type": "Question", "name": "Onde baixo o TurnMed?", "acceptedAnswer": {"@type": "Answer", "text": "O TurnMed já está no Google Play, para Android. A versão para iPhone vem depois."}},
     {"@type": "Question", "name": "O app manda cobrança para o hospital sozinho?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O TurnMed monta a mensagem e abre o compartilhamento do seu celular. Você revisa, escolhe o aplicativo e envia. Nada sai do app sem você ver."}},
     {"@type": "Question", "name": "Funciona sem internet?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O que você salva fica no aparelho e vai para o servidor assim que a conexão voltar, sem perder nada pelo caminho."}},
     {"@type": "Question", "name": "Consigo importar a escala que já tenho?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Cole o texto da escala, do jeito que chegou no grupo, ou importe uma planilha CSV. Também dá para lançar vários plantões de uma vez, como semanal, quinzenal ou 12x36."}},
@@ -46,9 +48,10 @@
     <div class="nav-links">
       <a href="#como-funciona">Como funciona</a>
       <a href="#seguranca">Seus dados</a>
+      <a href="#planos">Planos</a>
       <a href="#perguntas">Perguntas</a>
     </div>
-    <a class="botao botao-pequeno" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar</a>
+    <a class="botao botao-pequeno" href="https://play.google.com/store/apps/details?id=com.turnmed.app">Baixar o app</a>
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-movel" aria-label="Abrir menu">
       <span></span><span></span>
     </button>
@@ -57,8 +60,9 @@
   <div class="menu-movel" id="menu-movel" hidden>
     <a href="#como-funciona">Como funciona</a>
     <a href="#seguranca">Seus dados</a>
+    <a href="#planos">Planos</a>
     <a href="#perguntas">Perguntas</a>
-    <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+    <a class="botao" href="https://play.google.com/store/apps/details?id=com.turnmed.app"><i class="ph ph-google-play-logo" aria-hidden="true"></i>Baixar no Google Play</a>
   </div>
 </header>
 
@@ -68,8 +72,8 @@
     <h1 class="titulo-hero entra" style="--d: 200ms">Seus plantões e quem ainda não pagou,<br> num lugar só.</h1>
     <p class="sub-hero entra" style="--d: 320ms">O TurnMed organiza a sua escala, avisa antes de cada plantão e mostra cada pagamento atrasado, hospital por hospital.</p>
     <div class="hero-acoes entra" style="--d: 440ms">
-      <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
-      <p class="hero-nota">Beta no Android agora. iPhone em seguida.</p>
+      <a class="botao" href="https://play.google.com/store/apps/details?id=com.turnmed.app"><i class="ph ph-google-play-logo" aria-hidden="true"></i>Baixar no Google Play</a>
+      <p class="hero-nota">Disponível para Android. iPhone em breve.</p>
     </div>
     <ul class="provas entra" style="--d: 560ms" aria-label="Garantias">
       <li><i class="ph ph-wifi-slash" aria-hidden="true"></i>Funciona sem internet</li>
@@ -227,6 +231,48 @@
     </div>
   </section>
 
+  <section class="planos revelar" id="planos" aria-labelledby="planos-titulo">
+    <h2 id="planos-titulo" class="h2">Planos</h2>
+    <p class="texto planos-sub">Comece de graça. Passe para o Pro quando quiser o controle financeiro completo.</p>
+    <div class="planos-grade">
+      <article class="plano">
+        <h3 class="plano-nome">Free</h3>
+        <p class="plano-preco"><strong>R$ 0</strong></p>
+        <p class="plano-nota">Para sempre</p>
+        <ul class="plano-lista">
+          <li><i class="ph ph-check" aria-hidden="true"></i>Plantões ilimitados</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Agenda, próximo plantão e lembretes</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Até 2 hospitais ativos</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Importação da escala e calendário do celular</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Backup e exportação dos seus dados</li>
+        </ul>
+      </article>
+      <article class="plano plano-pro">
+        <h3 class="plano-nome">Pro mensal</h3>
+        <p class="plano-preco"><strong>R$ 9,90</strong>/mês</p>
+        <p class="plano-nota">Nos 3 primeiros meses. Depois, R$ 19,99/mês.</p>
+        <ul class="plano-lista">
+          <li><i class="ph ph-check" aria-hidden="true"></i>Tudo do Free</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Hospitais ilimitados, com cor própria</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Quem pagou, quem atrasou e alertas de vencimento</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Painel financeiro, metas e comparação entre meses</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Plantões recorrentes e resumo para o contador</li>
+        </ul>
+      </article>
+      <article class="plano plano-pro">
+        <p class="plano-selo">Fundador</p>
+        <h3 class="plano-nome">Pro anual</h3>
+        <p class="plano-preco"><strong>R$ 149,90</strong>/ano</p>
+        <p class="plano-nota">No primeiro ano, para quem assina no lançamento. Renova por R$ 179,90/ano.</p>
+        <ul class="plano-lista">
+          <li><i class="ph ph-check" aria-hidden="true"></i>Tudo do Pro mensal</li>
+          <li><i class="ph ph-check" aria-hidden="true"></i>Sai por R$ 12,49 por mês</li>
+        </ul>
+      </article>
+    </div>
+    <p class="planos-aviso">Assinatura pelo Google Play, com renovação automática. Cancele quando quiser na própria loja.</p>
+  </section>
+
   <section class="perguntas revelar" id="perguntas" aria-labelledby="perguntas-titulo">
     <div class="perguntas-lado">
       <h2 id="perguntas-titulo" class="h2">Perguntas frequentes</h2>
@@ -234,8 +280,8 @@
     </div>
     <div class="faq">
       <details>
-        <summary>Quando o TurnMed chega nas lojas?</summary>
-        <p>Primeiro no Android, pelo Google Play. A versão para iPhone vem depois. Quem pedir para testar agora entra no beta antes do lançamento.</p>
+        <summary>Onde baixo o TurnMed?</summary>
+        <p>No <a href="https://play.google.com/store/apps/details?id=com.turnmed.app">Google Play</a>, para Android. A versão para iPhone vem depois.</p>
       </details>
       <details>
         <summary>O app manda cobrança para o hospital sozinho?</summary>
@@ -264,9 +310,9 @@
     <div class="final-cartao">
       <div class="final-brilho" aria-hidden="true"></div>
       <img class="final-icone" src="img/icone.png" width="96" height="96" alt="">
-      <h2 id="final-titulo" class="h2">Teste antes de todo mundo</h2>
-      <p class="texto">Mande um e-mail dizendo se o seu celular é Android ou iPhone. A gente responde com o convite para o beta.</p>
-      <a class="botao" href="mailto:gestaoturnmed@gmail.com?subject=Quero%20testar%20o%20TurnMed&amp;body=Ol%C3%A1.%20Sou%20m%C3%A9dico(a)%20plantonista%20e%20quero%20testar%20o%20TurnMed.%0D%0AMeu%20celular%20%C3%A9%20(Android%20ou%20iPhone)%3A%20">Quero testar o TurnMed</a>
+      <h2 id="final-titulo" class="h2">Seus plantões em ordem a partir de hoje</h2>
+      <p class="texto">Baixe no Google Play e comece pela sua escala deste mês. Usa iPhone? Escreva para <a href="mailto:gestaoturnmed@gmail.com">gestaoturnmed@gmail.com</a> e avisamos quando sair.</p>
+      <a class="botao" href="https://play.google.com/store/apps/details?id=com.turnmed.app"><i class="ph ph-google-play-logo" aria-hidden="true"></i>Baixar no Google Play</a>
     </div>
   </section>
 </main>

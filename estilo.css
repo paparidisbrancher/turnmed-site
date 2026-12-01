@@ -82,7 +82,7 @@ p { margin: 0; text-wrap: pretty; }
 
 .botao {
   position: relative; overflow: hidden; isolation: isolate;
-  display: inline-flex; align-items: center; justify-content: center;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 48px; padding: 12px 24px;
   background: var(--marca); color: var(--marca-texto);
   border-radius: 9999px; text-decoration: none;
@@ -323,6 +323,24 @@ section:not(.hero) { padding: 96px 16px 0; }
 .cartao-icone { width: 48px; height: 48px; border-radius: 9999px; background: var(--linha); color: var(--marca); display: grid; place-items: center; font-size: 24px; margin-bottom: 16px; transition: transform 500ms var(--curva); }
 .cartao:hover .cartao-icone { transform: scale(1.08) rotate(-6deg); }
 
+/* Planos */
+.planos { max-width: 1072px; margin: 0 auto; text-align: center; }
+.planos-sub { max-width: 560px; margin: 16px auto 0; }
+.planos-grade { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
+.plano { position: relative; background: var(--superficie); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 8px; }
+.plano-pro { box-shadow: inset 0 0 0 1px rgba(95, 212, 189, 0.35); }
+.plano-selo { position: absolute; top: 24px; right: 24px; padding: 4px 12px; border-radius: 9999px; background: rgba(95, 212, 189, 0.12); color: var(--marca); font-size: 12px; line-height: 16px; font-weight: 600; }
+.plano-nome { font-size: 18px; line-height: 28px; font-weight: 600; }
+.plano-preco { color: var(--apagado); }
+.plano-preco strong { color: var(--texto); font-size: 36px; line-height: 44px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.plano-nota { color: var(--apagado); font-size: 14px; line-height: 20px; min-height: 40px; }
+.plano-lista { list-style: none; padding: 16px 0 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 12px; box-shadow: inset 0 1px var(--linha); }
+.plano-lista li { display: flex; gap: 8px; font-size: 15px; line-height: 22px; }
+.plano-lista i { color: var(--marca); margin-top: 3px; }
+.planos-aviso { margin-top: 24px; color: var(--apagado); font-size: 14px; line-height: 20px; }
+.final .texto a { color: var(--marca); }
+.botao i { font-size: 20px; }
+
 /* Perguntas */
 .perguntas { display: grid; grid-template-columns: 320px 1fr; gap: 64px; align-items: start; }
 .perguntas-lado { position: sticky; top: 120px; }
@@ -388,7 +406,8 @@ section:not(.hero) { padding: 96px 16px 0; }
   .tela-movel { display: block; max-width: 280px; margin: 0 auto; }
   .contador-cartao { grid-template-columns: 1fr; padding: 32px 24px; gap: 32px; }
   .tagline-texto { font-size: 36px; line-height: 40px; }
-  .passos, .cartoes { grid-template-columns: 1fr; }
+  .passos, .cartoes, .planos-grade { grid-template-columns: 1fr; }
+  .plano-nota { min-height: 0; }
   .perguntas { grid-template-columns: 1fr; gap: 32px; }
   .perguntas-lado { position: static; }
   .final-cartao { padding: 64px 24px; }
